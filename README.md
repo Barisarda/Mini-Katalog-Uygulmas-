@@ -8,7 +8,7 @@ Bu proje Flutter ile geliştirilmiş olup basit bir mini katalog uygulamasıdır
 - GridView ile ürün kartları
 - Ürün detay sayfası
 - Navigator ile sayfa geçişi
-- Basit sepet sayacı simülasyonu
+- Bir alışveriş sepetine eklenen ürünlerin kaç tane olduğunu gösteren temel bir sayaç modeli
 - Düzenli klasör yapısı
 
 ## Kullanılan Teknolojiler
