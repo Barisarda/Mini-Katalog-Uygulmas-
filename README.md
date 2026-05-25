@@ -17,6 +17,10 @@ Bu proje Flutter ile geliştirilmiş olup basit bir mini katalog uygulamasıdır
 - Dart
 - Material Design
 
+## Flutter Sürümü
+
+Flutter 3.41.9
+
 ## Çalıştırma Adımları
 
 ```bash
